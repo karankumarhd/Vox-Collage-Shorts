@@ -1,0 +1,43 @@
+{
+  "title": "The Forgotten Canal of 1882",
+  "language": "hinglish",
+  "palette_mood": "newsprint_crimson",
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "NARRATOR",
+      "text": "1882 ke ek purane British survey map par ek aisi red line bani hai jise baad mein mita diya gaya.",
+      "headline": "ARCHIVE FILE 1882",
+      "scene": "map_route",
+      "camera": "slow_push_in",
+      "sfx": "paper_slide"
+    },
+    {
+      "id": 2,
+      "speaker": "NARRATOR",
+      "text": "Yeh koi ordinary border nahi tha, balki ek secret trade shortcut ka blueprint tha.",
+      "headline": "THE SECRET SHORTCUT",
+      "scene": "blueprint_cutout",
+      "camera": "pan_right",
+      "sfx": "highlighter_sweep"
+    },
+    {
+      "id": 3,
+      "speaker": "NARRATOR",
+      "text": "Us waqt ke akhbaaron ne is project par sawaal uthaye, par teen mahine mein saare records seal kar diye gaye.",
+      "headline": "RECORDS SEALED",
+      "scene": "newspaper_stack",
+      "camera": "jitter_zoom",
+      "sfx": "camera_shutter"
+    },
+    {
+      "id": 4,
+      "speaker": "NARRATOR",
+      "text": "Aaj satellite imagery mein us purane route ke nishaan abhi bhi zameen par dikhai dete hain.",
+      "headline": "STILL VISIBLE TODAY",
+      "scene": "map_reveal",
+      "camera": "pull_back",
+      "sfx": "typewriter_ding"
+    }
+  ]
+}
